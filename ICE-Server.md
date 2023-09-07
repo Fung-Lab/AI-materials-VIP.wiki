@@ -31,6 +31,8 @@ ssh gburdell23@login-ice.pace.gatech.edu
 
 The ssh client will prompt you to enter your password. This should be your GT account password.
 
+> If you are not on campus network, GT VPN is required.
+
 ## Web-based User Interface
 ICE also provides several web-based services such as Jupyter (Python, Julia and R), Matlab and Rstudio.
 
